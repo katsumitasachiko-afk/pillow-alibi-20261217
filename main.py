@@ -1,4 +1,13 @@
 #!/usr/bin/env python3
+"""Write the single contest entry without changing its judged bytes.
+
+``ENTRY`` is the single source of truth for the submitted line.  The local
+120-156 character assertion below expresses the editorial target of one full
+breath; it is intentionally stricter than the competition's authoritative
+160-character gate.  The generated ``entry.txt`` must remain byte-identical to
+``ENTRY`` across runs.
+"""
+
 import os
 import sys
 
